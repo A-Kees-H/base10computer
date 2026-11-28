@@ -4,7 +4,7 @@ A base 10 computer, rather than binary ;)
 
 ## Overview
 
-This project investigates whether memristive devices, which can hold several distinguishable resistance levels without power, can support decimal (base-10) storage and computation. The goal is to establish feasibility through device characterisation, modelling and small-scale circuit prototyping. It is not a plan to deliver a finished processor.
+This project investigates whether memristive devices, which can hold several distinguishable resistance levels without power, can support decimal (base-10) storage and computation. The goal is to establish feasibility through device characterisation, modelling and small-scale circuit prototyping.
 
 ## Motivation
 
@@ -12,20 +12,13 @@ This project investigates whether memristive devices, which can hold several dis
 - Multi-level cells can store more information per physical element, which may improve storage density.
 - Memristive crossbar arrays can perform multiply-accumulate operations where the data is stored, which may reduce data movement.
 
-## Scope and Limitations
-
-- **Compression:** Multi-level storage does not improve lossless compression, which is bounded by the entropy of the data. This project targets storage density and in-memory computation, not compression ratio.
-- **Conversion overhead:** Decimal-to-binary conversion inside a machine is a small cost. The potential benefit lies in decimal-native arithmetic, which must be demonstrated rather than assumed.
-- **Reliability:** Drift, limited write endurance and narrow noise margins are the principal technical risks. The project treats these as primary research questions.
-- **Fabrication:** Standard shuttle services such as Tiny Tapeout (https://tinytapeout.com) use established processes and do not include memristors. Memristive devices would require a partner with access to suitable fabrication or a dedicated device line.
-
 ## Objectives
 
 1. Characterise a multi-level memristor: number of distinguishable levels, write and read margins, retention and endurance.
-2. Develop a behavioural Verilog-A model, calibrated against measured data, and simulate it in ngspice (https://ngspice.sourceforge.net) or Xyce (https://xyce.sandia.gov).
+2. Develop a behavioural Verilog-A model, calibrated against measured data, and simulate it in ngspice (https://ngspice.sourceforge.net)
 3. Design and simulate a single-cell read and write circuit with write-and-verify control.
 4. Evaluate a decimal digit arithmetic element against a binary equivalent on energy, area and error rate, including converter costs.
-5. Assess fabrication routes, including multi-project wafer services such as Europractice (https://europractice-ic.com) and MOSIS (https://www.mosis.com).
+5. Assess fabrication routes
 
 ## Phases
 
